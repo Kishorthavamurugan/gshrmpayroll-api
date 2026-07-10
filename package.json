@@ -1,0 +1,9 @@
+{
+    "name": "gshrmpayroll-api",
+    "private": true,
+    "type": "module",
+    "dependencies": {
+        "@vercel/functions": "^3.7.5",
+        "nodemailer": "^9.0.3"
+    }
+}
